@@ -1,0 +1,16 @@
+# Downloaded dataset assets. Never commit these: the licence does not allow
+# redistribution from here, and they are ~130 MB.
+assets/
+out/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# editors / OS
+.DS_Store
+.idea/
+.vscode/
